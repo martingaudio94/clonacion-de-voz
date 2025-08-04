@@ -7,7 +7,7 @@ Este proyecto  esta diseñado para explorar e investigar la generacion de voz.
 
 #### * instalar virtualenv para python.
 #### * Crear y activar el entorno virtual de python
-#### * instalar los requirements.txt <pip install -r requirements.txt>
+#### * instalar los requirements.txt <pip install -r requirements.txt>  -> revisar la instalacion de pytorch y torchaudio , ya que si no se tiene GPU se debe instalar la version de pytorch CPU compatible con la misma version
 
 ## Archivos principales
 
