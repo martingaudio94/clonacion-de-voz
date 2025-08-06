@@ -1,4 +1,6 @@
 from TTS.api import TTS
+from dotenv import load_dotenv
+import os
 
 # Elegí el modelo YourTTS desde Hugging Face
 tts = TTS(model_name="tts_models/multilingual/multi-dataset/xtts_v2")
@@ -7,7 +9,7 @@ tts = TTS(model_name="tts_models/multilingual/multi-dataset/xtts_v2")
 texto = "Hola este es el texto que utilizaremos para generar el nuevo audio"
 
 # Audio de referencia (tu voz)
-wav_referencia = "voz_de_referencia.wav"
+wav_referencia =  os.getenv("WAV_REFERENCE_NAME") + ".wav"
 
 # Generá el audio y guardalo como salida.wav
 tts.tts_to_file(

@@ -1,6 +1,10 @@
 import ffmpeg
+from dotenv import load_dotenv
+import os
 
-input_file = "voces/audio_descargado.opus"    # Tu archivo de WhatsApp
-output_file = "audio_convertido.wav"
+load_dotenv()
+
+input_file = "voces/" + os.getenv("DOWNLOAD_AUDIO_NAME") + ".opus"    # Tu archivo de Descargado
+output_file = os.getenv("WAV_OUTPUT_NAME") + ".wav"
 
 ffmpeg.input(input_file).output(output_file).run()
